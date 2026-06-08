@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<!-- saved from url=(0259)https://chatgpt2.toolspix.com/backend-api/estuary/content?id=file_00000000d59c71f5b08afabd53d4dbaa&fn=meta_ads_sales_dashboard_with_date_shortcuts.html&cd=attachment&ts=494711&p=fs&cid=1&sig=930ff325deb1774ef0bf415e003560c7a180e414c6e0f94d6d117a40f70777b1&v=0 -->
+<html lang="en" data-qb-installed="true"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meta Ads Sales Performance Dashboard</title>
+  <script src="./Meta Ads Sales Performance Dashboard_files/saved_resource"></script>
+  <script src="./Meta Ads Sales Performance Dashboard_files/chart.umd.min.js.download"></script>
+  <style>
+    body { background:#f6f7fb; }
+    .card { background:#fff; border-radius:16px; box-shadow:0 8px 24px rgba(15,23,42,.06); }
+    canvas { max-height:310px; }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.mx-auto{margin-left:auto;margin-right:auto}.mb-3{margin-bottom:0.75rem}.mb-6{margin-bottom:1.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-80{height:20rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}@media (min-width: 768px){.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}</style></head>
+<body class="text-slate-800" data-new-gr-c-s-check-loaded="14.1299.0" data-gr-ext-installed="">
+  <main class="max-w-7xl mx-auto px-4 py-6">
+    <section class="mb-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <h1 class="text-2xl md:text-3xl font-bold">Meta Ads Sales Performance Dashboard</h1>
+        <p class="text-slate-500 mt-1">Upload a JSON file to update all KPIs, slicers, and charts dynamically.</p>
+      </div>
+      <label class="card px-4 py-3 cursor-pointer inline-flex items-center gap-3">
+        <span class="font-semibold">Upload JSON</span>
+        <input id="fileInput" type="file" accept=".json,application/json" class="hidden">
+      </label>
+    </section>
+
+    <section class="card p-4 mb-6">
+      <h2 class="font-bold mb-3">Global Slicers</h2>
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-3">
+        <div>
+          <label class="text-sm text-slate-500">Profile</label>
+          <select id="profileFilter" class="w-full mt-1 border rounded-lg px-3 py-2"><option value="">All profiles</option><option value="ad_sparkify">ad_sparkify</option><option value="ads_fusion_">ads_fusion_</option><option value="shopi_nova">shopi_nova</option><option value="socialadcrafter">socialadcrafter</option></select>
+        </div>
+        <div>
+          <label class="text-sm text-slate-500">Status</label>
+          <select id="statusFilter" class="w-full mt-1 border rounded-lg px-3 py-2"><option value="">All statuses</option><option value="Cancelled">Cancelled</option><option value="Delivered">Delivered</option></select>
+        </div>
+        <div>
+          <label class="text-sm text-slate-500">Assigned</label>
+          <select id="assignedFilter" class="w-full mt-1 border rounded-lg px-3 py-2"><option value="">All assigned</option><option value="Faruk">Faruk</option><option value="Kamrul">Kamrul</option><option value="Makshud">Makshud</option><option value="Maksudul">Maksudul</option><option value="Rafsan">Rafsan</option><option value="Rakib">Rakib</option></select>
+        </div>
+        <div>
+          <label class="text-sm text-slate-500">From Date</label>
+          <input id="fromDate" type="date" class="w-full mt-1 border rounded-lg px-3 py-2">
+        </div>
+        <div>
+          <label class="text-sm text-slate-500">To Date</label>
+          <input id="toDate" type="date" class="w-full mt-1 border rounded-lg px-3 py-2">
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <label class="text-sm text-slate-500">Date Shortcuts</label>
+        <div class="flex flex-wrap gap-2 mt-2">
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="today">Today</button>
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="last7">Last 7 Days</button>
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="last30">Last 30 Days</button>
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="thisMonth">This Month</button>
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="lastMonth">Last Month</button>
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="next7">Next 7 Days</button>
+          <button class="dateShortcut px-3 py-2 rounded-lg border bg-white" data-range="nextMonth">Next Month</button>
+        </div>
+      </div>
+
+      <button id="resetBtn" class="mt-4 px-4 py-2 rounded-lg bg-slate-900 text-white">Reset Filters</button>
+    </section>
+
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+      <div class="card p-4"><p class="text-sm text-slate-500">Total Orders</p><h3 id="kpiOrders" class="text-2xl font-bold mt-1">10</h3></div>
+      <div class="card p-4"><p class="text-sm text-slate-500">Gross Amount</p><h3 id="kpiGross" class="text-2xl font-bold mt-1">$1,432</h3></div>
+      <div class="card p-4"><p class="text-sm text-slate-500">Net After 20%</p><h3 id="kpiNet" class="text-2xl font-bold mt-1">$1,145.6</h3></div>
+      <div class="card p-4"><p class="text-sm text-slate-500">Repeat Client Rate</p><h3 id="kpiRepeat" class="text-2xl font-bold mt-1">0.00%</h3></div>
+    </section>
+
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+      <div class="card p-4">
+        <h2 class="font-bold mb-3">Revenue by Profile</h2>
+        <canvas id="revenueByProfile" style="display: block; box-sizing: border-box; height: 290px; width: 580px;" width="580" height="290"></canvas>
+      </div>
+      <div class="card p-4">
+        <h2 class="font-bold mb-3">Orders by Status</h2>
+        <canvas id="ordersByStatus" style="display: block; box-sizing: border-box; height: 310px; width: 580px;" width="580" height="310"></canvas>
+      </div>
+      <div class="card p-4">
+        <h2 class="font-bold mb-3">Monthly Revenue Trend</h2>
+        <canvas id="monthlyRevenue" style="display: block; box-sizing: border-box; height: 290px; width: 580px;" width="580" height="290"></canvas>
+      </div>
+      <div class="card p-4">
+        <h2 class="font-bold mb-3">Top Assigned Performers</h2>
+        <canvas id="assignedPerformance" style="display: block; box-sizing: border-box; height: 290px; width: 580px;" width="580" height="290"></canvas>
+      </div>
+    </section>
+
+
+
+    <section class="card p-4 mb-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-3">
+        <div>
+          <h2 class="font-bold">Next 3 Days Delivery Projects</h2>
+          <p class="text-sm text-slate-500">Shows active projects with delivery/deadline dates within the next 3 days. Dates like Jun 10, 12:05 AM are treated as current-year deadlines.</p>
+        </div>
+        <span id="nextDeliverySummary" class="text-sm font-semibold bg-slate-100 px-3 py-2 rounded-lg">0 projects · $0</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="text-left p-2">Due Group</th>
+              <th class="text-left p-2">Order ID</th>
+              <th class="text-left p-2">Profile</th>
+              <th class="text-left p-2">Client</th>
+              <th class="text-left p-2">Assigned</th>
+              <th class="text-left p-2">Status</th>
+              <th class="text-left p-2">Deadline/Delivery Time</th>
+              <th class="text-right p-2">Amount</th>
+            </tr>
+          </thead>
+          <tbody id="nextDeliveryTable"><tr><td colspan="8" class="p-3 text-center text-slate-500">No active projects due in the next 3 days.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card p-4 mb-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-3">
+        <div>
+          <h2 class="font-bold">Client Chat Assistant</h2>
+          <p class="text-sm text-slate-500">Type a full or partial client name to get all order updates from the uploaded JSON.</p>
+        </div>
+        <button id="clearChatBtn" class="px-4 py-2 rounded-lg border">Clear Chat</button>
+      </div>
+
+      <div id="chatMessages" class="bg-slate-50 border rounded-xl p-3 h-80 overflow-y-auto text-sm mb-3">
+        <div class="bg-white p-3 rounded-xl shadow-sm max-w-3xl">
+          <strong>Assistant:</strong> Search any client name, for example <em>coverszazoulo</em>, <em>casacle</em>, or part of a username. I will show all matched orders and updates.
+        </div>
+      </div>
+
+      <div class="flex flex-col md:flex-row gap-2">
+        <input id="clientChatInput" type="text" placeholder="Ask: updates for client name..." class="w-full border rounded-lg px-3 py-2">
+        <button id="clientChatBtn" class="px-5 py-2 rounded-lg bg-slate-900 text-white">Ask</button>
+      </div>
+    </section>
+
+    <section class="card p-4">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-bold">Filtered Orders</h2>
+        <p id="tableCount" class="text-sm text-slate-500">10 rows</p>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="text-left p-2">Order ID</th>
+              <th class="text-left p-2">Profile</th>
+              <th class="text-left p-2">Client</th>
+              <th class="text-left p-2">Assigned</th>
+              <th class="text-left p-2">Status</th>
+              <th class="text-left p-2">Order Date</th>
+              <th class="text-right p-2">Amount</th>
+            </tr>
+          </thead>
+          <tbody id="ordersTable">
+    <tr class="border-b">
+      <td class="p-2">FO61AC478FD82</td>
+      <td class="p-2">ad_sparkify</td>
+      <td class="p-2">rubennm</td>
+      <td class="p-2">Maksudul</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">06 Aug, 2025</td>
+      <td class="p-2 text-right">$48</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO3D6D8F9541</td>
+      <td class="p-2">ad_sparkify</td>
+      <td class="p-2">velaru</td>
+      <td class="p-2">Rafsan</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">28 Aug, 2025</td>
+      <td class="p-2 text-right">$148</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO71AE22BB181</td>
+      <td class="p-2">ad_sparkify</td>
+      <td class="p-2">assankhan</td>
+      <td class="p-2">Faruk</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">3 Sep, 2025</td>
+      <td class="p-2 text-right">$160</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO421B6D1EE86</td>
+      <td class="p-2">shopi_nova</td>
+      <td class="p-2">shinypige0n</td>
+      <td class="p-2">Faruk</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">25 Sep, 2025</td>
+      <td class="p-2 text-right">$208</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO2143ACE0F44</td>
+      <td class="p-2">socialadcrafter</td>
+      <td class="p-2">fredmartinez92</td>
+      <td class="p-2">Faruk</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">26 Sep, 2025</td>
+      <td class="p-2 text-right">$240</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO428701684C8</td>
+      <td class="p-2">ad_sparkify</td>
+      <td class="p-2">soapworld</td>
+      <td class="p-2">Makshud</td>
+      <td class="p-2">Cancelled</td>
+      <td class="p-2">23 Sep, 2025</td>
+      <td class="p-2 text-right">$160</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO8361341FF08</td>
+      <td class="p-2">ads_fusion_</td>
+      <td class="p-2">eddysunday</td>
+      <td class="p-2">Faruk</td>
+      <td class="p-2">Cancelled</td>
+      <td class="p-2">13 Oct, 2025</td>
+      <td class="p-2 text-right">$24</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO62F678C2748</td>
+      <td class="p-2">ads_fusion_</td>
+      <td class="p-2">launch_pad</td>
+      <td class="p-2">Faruk</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">26 Oct, 2025</td>
+      <td class="p-2 text-right">$50</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">FO428D71EC3C8</td>
+      <td class="p-2">shopi_nova</td>
+      <td class="p-2">core_brown1</td>
+      <td class="p-2">Kamrul</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">2 Dec, 2025</td>
+      <td class="p-2 text-right">$274</td>
+    </tr>
+  
+    <tr class="border-b">
+      <td class="p-2">Fo16CEB84F81</td>
+      <td class="p-2">ads_fusion_</td>
+      <td class="p-2">angieportis</td>
+      <td class="p-2">Rakib</td>
+      <td class="p-2">Delivered</td>
+      <td class="p-2">3 Dec, 2025</td>
+      <td class="p-2 text-right">$120</td>
+    </tr>
+  </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+<script>
+let rawData = [
+  {"F":"$48","Assigned":"Maksudul","Profiles":"ad_sparkify","Client Names":"rubennm","Order Id":"FO61AC478FD82","Order Date":"06 Aug, 2025","Status":"Deliverd"},
+  {"F":"$148","Assigned":"Rafsan","Profiles":"ad_sparkify","Client Names":"velaru","Order Id":"FO3D6D8F9541","Order Date":"28 Aug, 2025","Status":"Deliverd"},
+  {"F":"$160","Assigned":"Faruk","Profiles":"ad_sparkify","Client Names":"assankhan","Order Id":"FO71AE22BB181","Order Date":"3 Sep, 2025","Status":"Deliverd"},
+  {"F":"$208","Assigned":"Faruk","Profiles":"shopi_nova","Client Names":"shinypige0n","Order Id":"FO421B6D1EE86","Order Date":"25 Sep, 2025","Status":"Deliverd"},
+  {"F":"$240","Assigned":"Faruk","Profiles":"socialadcrafter","Client Names":"fredmartinez92","Order Id":"FO2143ACE0F44","Order Date":"26 Sep, 2025","Status":"Deliverd"},
+  {"F":"$160","Assigned":"Makshud","Profiles":"ad_sparkify","Client Names":"soapworld","Order Id":"FO428701684C8","Order Date":"23 Sep, 2025","Status":"Cancelled"},
+  {"F":"$24","Assigned":"Faruk","Profiles":"ads_fusion_","Client Names":"eddysunday","Order Id":"FO8361341FF08","Order Date":"13 Oct, 2025","Status":"Cancelled"},
+  {"F":"$50","Assigned":"Faruk","Profiles":"ads_fusion_","Client Names":"launch_pad","Order Id":"FO62F678C2748","Order Date":"26 Oct, 2025","Status":"Deliverd"},
+  {"F":"$274","Assigned":"Kamrul","Profiles":"shopi_nova","Client Names":"core_brown1","Order Id":"FO428D71EC3C8","Order Date":"2 Dec, 2025","Status":"Deliverd"},
+  {"F":"$120","Assigned":"Rakib","Profiles":"ads_fusion_","Client Names":"angieportis","Order Id":"Fo16CEB84F81","Order Date":"3 Dec, 2025","Status":"Deliverd"}
+];
+
+let charts = {};
+
+function money(n){ return "$" + Number(n || 0).toLocaleString(undefined,{maximumFractionDigits:2}); }
+function pct(n){ return Number(n || 0).toFixed(2) + "%"; }
+function amount(v){ return Number(String(v || "0").replace(/[^0-9.-]/g, "")) || 0; }
+function normalizeStatus(s){
+  s = String(s || "Unknown").trim();
+  if (s.toLowerCase() === "deliverd") return "Delivered";
+  if (s.toLowerCase() === "cancelled") return "Cancelled";
+  if (!s) return "Unknown";
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+function normalizeProfile(p){
+  p = String(p || "Unknown").trim().toLowerCase().replace(/\s+/g, "_");
+  if (p.includes("spark")) return "ad_sparkify";
+  if (p.includes("fusion")) return "ads_fusion_";
+  if (p.includes("shopi")) return "shopi_nova";
+  if (p.includes("social")) return "socialadcrafter";
+  return p || "Unknown";
+}
+function parseDate(v){
+  if (!v) return null;
+  let original = String(v).trim();
+  if (!original || /not available|n\/a|order done|order cancelled/i.test(original)) return null;
+
+  // Supports: Jun 10, 12:05 AM / Jun 15, 4:42 PM
+  // Adds current year when year is missing.
+  const currentYear = new Date().getFullYear();
+  let s = original.replace(/\s+/g, " ");
+
+  const monthDayTime = s.match(/^([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(\d{1,2}:\d{2})\s*(AM|PM)$/i);
+  if (monthDayTime) {
+    s = `${monthDayTime[1]} ${monthDayTime[2]}, ${currentYear} ${monthDayTime[3]} ${monthDayTime[4]}`;
+  }
+
+  const monthDayOnly = s.match(/^([A-Za-z]{3,9})\s+(\d{1,2})$/i);
+  if (monthDayOnly) {
+    s = `${monthDayOnly[1]} ${monthDayOnly[2]}, ${currentYear}`;
+  }
+
+  let d = new Date(s);
+  if (!isNaN(d)) return d;
+
+  // Supports: 10 Jun, 12:05 AM
+  const dayMonthTime = original.match(/^(\d{1,2})\s+([A-Za-z]{3,9}),?\s+(\d{1,2}:\d{2})\s*(AM|PM)$/i);
+  if (dayMonthTime) {
+    d = new Date(`${dayMonthTime[2]} ${dayMonthTime[1]}, ${currentYear} ${dayMonthTime[3]} ${dayMonthTime[4]}`);
+    if (!isNaN(d)) return d;
+  }
+
+  return null;
+}
+function monthKey(d){
+  return d ? d.toLocaleString("en-US",{month:"short", year:"numeric"}) : "Unknown";
+}
+function cleanRows(data){
+  return data.map(r => {
+    const d = parseDate(r["Order Date"] || r.order_date || r.date);
+    return {
+      orderId: r["Order Id"] || r.order_id || "",
+      profile: normalizeProfile(r["Profiles"] || r.profile),
+      client: r["Client Names"] || r.client_name || "",
+      assigned: r["Assigned"] || r.assigned || "Unassigned",
+      status: normalizeStatus(r["Status"] || r.status),
+      orderDateRaw: r["Order Date"] || r.order_date || "",
+      orderDate: d,
+      amount: amount(r["F"] || r.amount || r.project_amount),
+      serviceLine: r["Service Line"] || r.service_line || ""
+    };
+  });
+}
+function unique(arr){ return [...new Set(arr.filter(Boolean))].sort(); }
+function setOptions(id, values, allLabel){
+  const el = document.getElementById(id);
+  const current = el.value;
+  el.innerHTML = `<option value="">${allLabel}</option>` + values.map(v => `<option value="${v}">${v}</option>`).join("");
+  el.value = values.includes(current) ? current : "";
+}
+function populateFilters(rows){
+  setOptions("profileFilter", unique(rows.map(r=>r.profile)), "All profiles");
+  setOptions("statusFilter", unique(rows.map(r=>r.status)), "All statuses");
+  setOptions("assignedFilter", unique(rows.map(r=>r.assigned)), "All assigned");
+}
+function filteredRows(){
+  const rows = cleanRows(rawData);
+  const profile = document.getElementById("profileFilter").value;
+  const status = document.getElementById("statusFilter").value;
+  const assigned = document.getElementById("assignedFilter").value;
+  const from = document.getElementById("fromDate").value ? new Date(document.getElementById("fromDate").value) : null;
+  const to = document.getElementById("toDate").value ? new Date(document.getElementById("toDate").value) : null;
+  if (to) to.setHours(23,59,59,999);
+  return rows.filter(r =>
+    (!profile || r.profile === profile) &&
+    (!status || r.status === status) &&
+    (!assigned || r.assigned === assigned) &&
+    (!from || (r.orderDate && r.orderDate >= from)) &&
+    (!to || (r.orderDate && r.orderDate <= to))
+  );
+}
+function groupSum(rows, key, metric="amount"){
+  const out = {};
+  rows.forEach(r => out[r[key] || "Unknown"] = (out[r[key] || "Unknown"] || 0) + (metric === "count" ? 1 : r.amount));
+  return out;
+}
+function sortedEntries(obj){ return Object.entries(obj).sort((a,b)=>b[1]-a[1]); }
+function makeChart(id, type, labels, data, label){
+  if (charts[id]) charts[id].destroy();
+  charts[id] = new Chart(document.getElementById(id), {
+    type,
+    data: { labels, datasets: [{ label, data, borderWidth: 2, borderRadius: 8, tension:.35 }] },
+    options: {
+      responsive:true,
+      plugins:{ legend:{ display:type !== "bar" }, tooltip:{ callbacks:{ label: ctx => `${ctx.dataset.label}: ${label.includes("Revenue") || label.includes("Amount") ? money(ctx.raw) : ctx.raw}` }}},
+      scales: type === "doughnut" ? {} : { y:{ beginAtZero:true } }
+    }
+  });
+}
+
+function getDeliveryDateFromRow(row){
+  // Your delivery data often comes under a blank-column header ("")
+  // and uses values like: Jun 10, 12:05 AM.
+  const possibleKeys = [
+    "", "Delivery Date", "delivery_date", "Delivery Time", "delivery_time",
+    "Due Date", "due_date", "Deadline Date", "deadline_date",
+    "OP Delivery time", "op_delivery_time", "Deadline", "deadline"
+  ];
+
+  for (const key of possibleKeys){
+    if (Object.prototype.hasOwnProperty.call(row, key)) {
+      const v = row[key];
+      const d = parseDate(v);
+      if (d) return {date:d, raw:String(v)};
+    }
+  }
+
+  // Fallback: scan every value in row and pick the first valid delivery-like date.
+  for (const value of Object.values(row)){
+    const d = parseDate(value);
+    if (d) return {date:d, raw:String(value)};
+  }
+
+  return {date:null, raw:getField(row, ["Deadline","OP Delivery time",""] ) || ""};
+}
+function startOfDay(d){
+  const x = new Date(d);
+  x.setHours(0,0,0,0);
+  return x;
+}
+function daysBetween(a,b){
+  return Math.round((startOfDay(b) - startOfDay(a)) / 86400000);
+}
+function dueGroupLabel(diff){
+  if (diff === 0) return "Today";
+  if (diff === 1) return "Tomorrow";
+  return `In ${diff} days`;
+}
+function updateNextDeliverySection(){
+  const rows = rawData.map(r => ({ original:r, clean:cleanRows([r])[0], delivery:getDeliveryDateFromRow(r) }));
+  const today = startOfDay(new Date());
+  const nextProjects = rows.filter(item => {
+    const d = item.delivery.date;
+    if (!d) return false;
+    const diff = daysBetween(today, d);
+    const status = normalizeStatus(getField(item.original, ["Status","status"]));
+    return diff >= 0 && diff <= 3 && status !== "Delivered" && status !== "Cancelled";
+  }).sort((a,b) => a.delivery.date - b.delivery.date);
+
+  const totalAmount = nextProjects.reduce((s,item) => s + item.clean.amount, 0);
+  document.getElementById("nextDeliverySummary").textContent = `${nextProjects.length} projects · ${money(totalAmount)}`;
+
+  const tbody = document.getElementById("nextDeliveryTable");
+  if (!nextProjects.length) {
+    tbody.innerHTML = `<tr><td colspan="8" class="p-3 text-center text-slate-500">No active projects due in the next 3 days.</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = nextProjects.map(item => {
+    const r = item.clean;
+    const diff = daysBetween(today, item.delivery.date);
+    return `
+      <tr class="border-b">
+        <td class="p-2 font-semibold">${dueGroupLabel(diff)}</td>
+        <td class="p-2">${escapeHTML(r.orderId)}</td>
+        <td class="p-2">${escapeHTML(r.profile)}</td>
+        <td class="p-2">${escapeHTML(r.client)}</td>
+        <td class="p-2">${escapeHTML(r.assigned)}</td>
+        <td class="p-2">${escapeHTML(r.status)}</td>
+        <td class="p-2">${escapeHTML(item.delivery.raw || r.orderDateRaw)}</td>
+        <td class="p-2 text-right">${money(r.amount)}</td>
+      </tr>
+    `;
+  }).join("");
+}
+
+function updateDashboard(){
+  const allRows = cleanRows(rawData);
+  populateFilters(allRows);
+  const rows = filteredRows();
+
+  const totalOrders = rows.length;
+  const gross = rows.reduce((a,r)=>a+r.amount,0);
+  const net = gross * .8;
+  const uniqueClients = new Set(rows.map(r=>String(r.client).trim().toLowerCase()).filter(Boolean)).size;
+  const repeatRate = totalOrders ? ((totalOrders - uniqueClients) / totalOrders) * 100 : 0;
+
+  document.getElementById("kpiOrders").textContent = totalOrders;
+  document.getElementById("kpiGross").textContent = money(gross);
+  document.getElementById("kpiNet").textContent = money(net);
+  document.getElementById("kpiRepeat").textContent = pct(Math.max(0, repeatRate));
+  updateNextDeliverySection();
+
+  const byProfile = sortedEntries(groupSum(rows,"profile"));
+  makeChart("revenueByProfile","bar",byProfile.map(x=>x[0]),byProfile.map(x=>x[1]),"Revenue");
+
+  const byStatus = sortedEntries(groupSum(rows,"status","count"));
+  makeChart("ordersByStatus","doughnut",byStatus.map(x=>x[0]),byStatus.map(x=>x[1]),"Orders");
+
+  const monthMap = {};
+  rows.forEach(r => {
+    const key = monthKey(r.orderDate);
+    if (!monthMap[key]) monthMap[key] = { amount:0, date:r.orderDate || new Date(0) };
+    monthMap[key].amount += r.amount;
+  });
+  const months = Object.entries(monthMap).sort((a,b)=>a[1].date-b[1].date);
+  makeChart("monthlyRevenue","line",months.map(x=>x[0]),months.map(x=>x[1].amount),"Revenue Trend");
+
+  const assigned = sortedEntries(groupSum(rows,"assigned")).slice(0,8);
+  makeChart("assignedPerformance","bar",assigned.map(x=>x[0]),assigned.map(x=>x[1]),"Amount by assigned");
+
+  const tbody = document.getElementById("ordersTable");
+  document.getElementById("tableCount").textContent = `${rows.length} rows`;
+  tbody.innerHTML = rows.slice(0,100).map(r => `
+    <tr class="border-b">
+      <td class="p-2">${r.orderId}</td>
+      <td class="p-2">${r.profile}</td>
+      <td class="p-2">${r.client}</td>
+      <td class="p-2">${r.assigned}</td>
+      <td class="p-2">${r.status}</td>
+      <td class="p-2">${r.orderDateRaw}</td>
+      <td class="p-2 text-right">${money(r.amount)}</td>
+    </tr>
+  `).join("");
+}
+
+function escapeHTML(value){
+  return String(value ?? "").replace(/[&<>"']/g, m => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#039;"
+  }[m]));
+}
+function addChatMessage(role, htmlContent){
+  const box = document.getElementById("chatMessages");
+  const align = role === "user" ? "ml-auto bg-slate-900 text-white" : "mr-auto bg-white";
+  const label = role === "user" ? "You" : "Assistant";
+  const div = document.createElement("div");
+  div.className = `${align} p-3 rounded-xl shadow-sm max-w-4xl mb-3`;
+  div.innerHTML = `<strong>${label}:</strong><br>${htmlContent}`;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+function getField(row, keys){
+  for (const key of keys){
+    if (row[key] !== undefined && row[key] !== null && String(row[key]).trim() !== "") return row[key];
+  }
+  return "";
+}
+function formatClientUpdate(row){
+  const orderId = escapeHTML(getField(row, ["Order Id","order_id","orderId"]));
+  const profile = escapeHTML(getField(row, ["Profiles","profile"]));
+  const client = escapeHTML(getField(row, ["Client Names","client_name","client"]));
+  const assigned = escapeHTML(getField(row, ["Assigned","assigned"]));
+  const status = escapeHTML(getField(row, ["Status","status"]));
+  const amountValue = escapeHTML(getField(row, ["F","amount","project_amount"]));
+  const orderDate = escapeHTML(getField(row, ["Order Date","order_date"]));
+  const deadline = escapeHTML(getField(row, ["Deadline","deadline"]));
+  const service = escapeHTML(getField(row, ["Service Line","service_line"]));
+  const access = escapeHTML(getField(row, ["Access Status","access_status"]));
+  const campaign = escapeHTML(getField(row, ["Campaign Status","campaign_status"]));
+  const special = escapeHTML(getField(row, ["Special Description","special_description"]));
+  const ctNote = escapeHTML(getField(row, ["CT Access Note","ct_access_note"]));
+  const extend = escapeHTML(getField(row, ["Time Extend","time_extend"]));
+  const revision = escapeHTML(getField(row, ["Revision","revision"]));
+  const deliveryTime = escapeHTML(getField(row, ["OP Delivery time","op_delivery_time"]));
+  const deliveryDate = escapeHTML(getField(row, ["","Delivery Date","delivery_date"]));
+
+  return `
+    <div class="border rounded-lg p-3 mb-2 bg-slate-50">
+      <div class="font-bold mb-1">${client || "Unknown client"} — ${orderId || "No order ID"}</div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-1">
+        <div><strong>Profile:</strong> ${profile || "N/A"}</div>
+        <div><strong>Assigned:</strong> ${assigned || "N/A"}</div>
+        <div><strong>Status:</strong> ${status || "N/A"}</div>
+        <div><strong>Amount:</strong> ${amountValue || "N/A"}</div>
+        <div><strong>Order Date:</strong> ${orderDate || "N/A"}</div>
+        <div><strong>Delivery/Update Date:</strong> ${deliveryDate || "N/A"}</div>
+        <div><strong>Deadline:</strong> ${deadline || "N/A"}</div>
+        <div><strong>Service Line:</strong> ${service || "N/A"}</div>
+        <div><strong>Access Status:</strong> ${access || "N/A"}</div>
+        <div><strong>Campaign Status:</strong> ${campaign || "N/A"}</div>
+        <div><strong>Time Extend:</strong> ${extend || "N/A"}</div>
+        <div><strong>Revision:</strong> ${revision || "N/A"}</div>
+      </div>
+      ${deliveryTime ? `<div class="mt-2"><strong>OP Delivery Time:</strong> ${deliveryTime}</div>` : ""}
+      ${special ? `<div class="mt-2"><strong>Special Description:</strong> ${special}</div>` : ""}
+      ${ctNote ? `<div class="mt-2"><strong>CT Access Note:</strong> ${ctNote}</div>` : ""}
+    </div>
+  `;
+}
+function summarizeClientResults(results){
+  const total = results.length;
+  const gross = results.reduce((sum, r) => sum + amount(getField(r, ["F","amount","project_amount"])), 0);
+  const delivered = results.filter(r => normalizeStatus(getField(r, ["Status","status"])) === "Delivered").length;
+  const cancelled = results.filter(r => normalizeStatus(getField(r, ["Status","status"])) === "Cancelled").length;
+  const wip = results.filter(r => {
+    const s = normalizeStatus(getField(r, ["Status","status"]));
+    return s !== "Delivered" && s !== "Cancelled";
+  }).length;
+  return `
+    <div class="mb-3 grid grid-cols-2 md:grid-cols-4 gap-2">
+      <div class="bg-slate-100 rounded-lg p-2"><strong>Total matched:</strong><br>${total}</div>
+      <div class="bg-slate-100 rounded-lg p-2"><strong>Gross amount:</strong><br>${money(gross)}</div>
+      <div class="bg-slate-100 rounded-lg p-2"><strong>Net after 20%:</strong><br>${money(gross * 0.8)}</div>
+      <div class="bg-slate-100 rounded-lg p-2"><strong>Status:</strong><br>${delivered} delivered, ${wip} WIP, ${cancelled} cancelled</div>
+    </div>
+  `;
+}
+function handleClientChat(){
+  const input = document.getElementById("clientChatInput");
+  const query = input.value.trim().toLowerCase();
+  if (!query) {
+    addChatMessage("assistant", "Please type a client name or part of a client username.");
+    return;
+  }
+  addChatMessage("user", escapeHTML(input.value.trim()));
+  const results = rawData.filter(r => {
+    const client = String(getField(r, ["Client Names","client_name","client"])).toLowerCase();
+    return client.includes(query);
+  });
+  if (!results.length) {
+    addChatMessage("assistant", `No updates found for <strong>${escapeHTML(input.value.trim())}</strong>. Try a shorter part of the client name.`);
+    input.value = "";
+    return;
+  }
+  const sorted = [...results].sort((a,b) => {
+    const da = parseDate(getField(a, ["Order Date","order_date"])) || new Date(0);
+    const db = parseDate(getField(b, ["Order Date","order_date"])) || new Date(0);
+    return db - da;
+  });
+  const response = summarizeClientResults(sorted) + sorted.map(formatClientUpdate).join("");
+  addChatMessage("assistant", response);
+  input.value = "";
+}
+
+document.getElementById("fileInput").addEventListener("change", e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = evt => {
+    try {
+      const parsed = JSON.parse(evt.target.result);
+      rawData = Array.isArray(parsed) ? parsed : (parsed.orders || parsed.data || []);
+      if (!Array.isArray(rawData)) throw new Error("JSON must be an array or contain orders/data array.");
+      document.getElementById("profileFilter").value = "";
+      document.getElementById("statusFilter").value = "";
+      document.getElementById("assignedFilter").value = "";
+      updateDashboard();
+    } catch(err) {
+      alert("Invalid JSON file: " + err.message);
+    }
+  };
+  reader.readAsText(file);
+});
+["profileFilter","statusFilter","assignedFilter","fromDate","toDate"].forEach(id => {
+  document.getElementById(id).addEventListener("change", updateDashboard);
+});
+document.getElementById("resetBtn").addEventListener("click", () => {
+  ["profileFilter","statusFilter","assignedFilter","fromDate","toDate"].forEach(id => document.getElementById(id).value = "");
+  document.querySelectorAll(".dateShortcut").forEach(btn => btn.classList.remove("bg-slate-900", "text-white"));
+  updateDashboard();
+});
+
+
+function toInputDate(d){
+  const x = new Date(d);
+  const y = x.getFullYear();
+  const m = String(x.getMonth() + 1).padStart(2, "0");
+  const day = String(x.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+function setDateRangeShortcut(type){
+  const now = new Date();
+  let start = new Date(now);
+  let end = new Date(now);
+
+  if (type === "today") {
+    start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    end = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  }
+  if (type === "last7") {
+    start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 6);
+    end = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  }
+  if (type === "last30") {
+    start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 29);
+    end = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  }
+  if (type === "thisMonth") {
+    start = new Date(now.getFullYear(), now.getMonth(), 1);
+    end = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+  }
+  if (type === "lastMonth") {
+    start = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+    end = new Date(now.getFullYear(), now.getMonth(), 0);
+  }
+  if (type === "next7") {
+    start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    end = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 6);
+  }
+  if (type === "nextMonth") {
+    start = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+    end = new Date(now.getFullYear(), now.getMonth() + 2, 0);
+  }
+
+  document.getElementById("fromDate").value = toInputDate(start);
+  document.getElementById("toDate").value = toInputDate(end);
+
+  document.querySelectorAll(".dateShortcut").forEach(btn => btn.classList.remove("bg-slate-900", "text-white"));
+  const active = document.querySelector(`.dateShortcut[data-range="${type}"]`);
+  if (active) active.classList.add("bg-slate-900", "text-white");
+
+  updateDashboard();
+}
+document.querySelectorAll(".dateShortcut").forEach(btn => {
+  btn.addEventListener("click", () => setDateRangeShortcut(btn.dataset.range));
+});
+
+document.getElementById("clientChatBtn").addEventListener("click", handleClientChat);
+document.getElementById("clientChatInput").addEventListener("keydown", e => {
+  if (e.key === "Enter") handleClientChat();
+});
+document.getElementById("clearChatBtn").addEventListener("click", () => {
+  document.getElementById("chatMessages").innerHTML = `
+    <div class="bg-white p-3 rounded-xl shadow-sm max-w-3xl">
+      <strong>Assistant:</strong> Chat cleared. Type a client name to get all updates.
+    </div>
+  `;
+});
+
+updateDashboard();
+</script>
+
+
+<veepn-lock-screen><template shadowrootmode="open"><style>html{box-sizing:border-box;text-size-adjust:100%;word-break:normal;tab-size:4}*,:before,:after{background-repeat:no-repeat;box-sizing:border-box}:before,:after{text-decoration:inherit;vertical-align:inherit}*{padding:0;margin:0}hr{overflow:visible;height:0;color:inherit;border:0;border-top:1px solid}details,main{display:block}summary{display:list-item}small{font-size:80%}[hidden]{display:none!important}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted}a{background-color:transparent}a:active,a:hover{outline-width:0}code,kbd,pre,samp{font-family:monospace}pre{font-size:1em}b,strong{font-weight:bolder}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{border-color:inherit;text-indent:0}iframe{border-style:none}input{border-radius:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{appearance:none}textarea{overflow:auto;resize:vertical}button,input,optgroup,select,textarea{font:inherit;color:inherit}optgroup{font-weight:700}button{overflow:visible}button,select{text-transform:none}button,[type=button],[type=reset],[type=submit],[role=button]{cursor:pointer}button::-moz-focus-inner,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{border-style:none;padding:0}button,html [type=button],[type=reset],[type=submit]{appearance:auto}button,input,select,textarea{background-color:transparent;border-style:none}button:-moz-focusring,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{outline:1px dotted ButtonText}select{appearance:none}a:focus,button:focus,input:focus,select:focus,textarea:focus{outline-width:0}select::-ms-expand{display:none}select::-ms-value{color:currentcolor}legend{border:0;color:inherit;display:table;white-space:normal;max-width:100%}::-webkit-file-upload-button{appearance:auto;color:inherit;font:inherit}[disabled]{cursor:default}img{border-style:none}progress{vertical-align:baseline}[aria-busy=true]{cursor:progress}[aria-controls]{cursor:pointer}[aria-disabled=true]{cursor:default}ul,ol{list-style-type:none}figure{margin:0}@keyframes slide-in{0%{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.gradient-blue{background:radial-gradient(106.41% 128.47% at 50.15% 128.47%,#23abff,#3066ff)}.gradient-green{background:radial-gradient(92.26% 118.88% at 50.15% .13%,#00c3c3,#00aab3)}.gradient-purple{background:radial-gradient(165.12% 115.56% at 50.15% .13%,#a15aff,#00a0eb)}.bg-blue{background-color:#f2f5ff}.bg-purple{background-color:#f7f0ff}.bg-green{background-color:#ebffed}.lock-screen{font-family:FigtreeVF,sans-serif;letter-spacing:normal;position:fixed;z-index:2147483638;right:24px;bottom:24px;width:327px;border-radius:24px;overflow:hidden;box-shadow:0 24px 32px #00000014;animation:slide-in .3s ease-in-out forwards}.lock-screen__content{position:relative;padding:24px 24px 64px}.lock-screen__close{position:absolute;top:16px;right:16px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;opacity:.5}.lock-screen__label{height:26px;width:fit-content;border-radius:50px;background-color:#fff3;padding-inline:16px;display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;font-size:12px;line-height:18px;margin:-8px auto 16px}.lock-screen__title{color:#fff;text-align:center;font-size:20px;line-height:28px;font-weight:600;margin-bottom:8px}.lock-screen__description{color:#f5f6f7;text-align:center;font-size:14px;line-height:20px}.lock-screen__description b{font-weight:600}.lock-screen__card{position:relative;z-index:1;margin-top:-44px;background-color:#fff;border-radius:24px;padding:32px 20px 20px}.lock-screen__inner{margin-bottom:24px}.lock-screen__submit{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;height:40px;width:100%;border-radius:12px;padding-inline:16px;background-color:#f70;color:#fff;margin-bottom:16px}.lock-screen__skip{display:flex;align-items:center;justify-content:center;font-size:14px;line-height:20px;color:#82829c;margin-inline:auto}.price-card{border:1px solid #f2f2fc;background:linear-gradient(254.14deg,#fafbff .04%,#f5f8ff 100.04%);border-radius:24px;padding:24px 28px}.price-card__label{color:#4a5764;text-align:center;font-size:14px;line-height:20px;text-transform:uppercase;margin-bottom:16px}.price-card__price{display:flex;justify-content:center;align-items:flex-start;column-gap:2px;margin-bottom:12px}.price-card__currency{color:#515478;font-size:18px;line-height:28px}.price-card__number{color:#14142a;text-align:center;font-size:64px;line-height:54px}.price-card__wrap{display:flex;flex-direction:column}.price-card__decimal{color:#515478;font-size:18px;line-height:28px;font-weight:600}.price-card__period{color:#515478;font-size:14px;line-height:20px;margin-top:-6px}.price-card__discount{position:relative;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.price-card__discount-divider{position:absolute;z-index:0;top:50%;left:0;width:100%;height:1px;background-color:#dbe2f9;transform:translateY(-50%)}.price-card__discount-icon{position:absolute;z-index:1;top:50%;left:50%;transform:translate(-50%,-50%)}.price-card__discount-text{position:relative;z-index:2;color:#fff;font-size:12px;font-weight:600;line-height:18px}.price-card__features{display:flex;align-items:center;justify-content:center;column-gap:16px}.price-card__feature{color:#222e3a;font-size:14px;line-height:20px;display:flex;align-items:center;gap:6px}.price-card__feature:before{content:"";display:block;width:4px;height:4px;background-color:#20df9e;border-radius:50%;flex-shrink:0}.features-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.features-list__item{display:flex;flex-direction:column;align-items:center;gap:6px}.features-list__icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center}.features-list__text{color:#293a53;text-align:center;font-size:16px;line-height:24px;letter-spacing:-.1px}</style></template><style>@font-face{font-family:FigtreeVF;src:url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2 supports variations"),url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2-variations");font-weight:100 1000;font-display:swap}</style></veepn-lock-screen></body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
